@@ -34,16 +34,19 @@ for, not a guess. Check the id exists (`git grep -n 'FR-L1.9' docs/product`).
 
 ## 2. Write the body
 
-Five parts, each on its own line, one or two sentences each:
+Five parts, each on its own line, as long as they need to be. Write for a reader
+who knows the product but not this corner of it: full sentences, and every
+internal name (a function, an exit code, a job, a change row like `C10`, a
+required input number) explained in a few words where it first appears.
 
 ```
-Why: <what is wrong or missing, and for whom>.
+Why: <what is wrong or missing: who hits it, what they do, what they see>.
 
-Design: spec §<n> (<part>); FR-<id>.
+Design: spec §<n> (<part>: what it says in a few words); FR-<id> (<its gist>).
 
 State: <what the code does today, naming the file or test that shows it>.
 
-Approach: <the change in one sentence, with the main design choice if made>.
+Approach: <the change, with the main design choice and why, if made>.
 
 Done when: <the observable condition a closer checks>.
 ```
@@ -53,8 +56,8 @@ Check the code for State; never state from memory. Name code by repository path
 or pin commits. For a `decision`, Done when is the question to answer and who
 answers it. For a `debt`, add **Trigger:** what should make someone pay it. For an
 `idea`, add **Worth it when:**. Work found while on another issue ends with
-`Found in #N.` Keep the body under about 500 characters; longer reasoning belongs
-in the spec, named on the Design line, not copied into the issue.
+`Found in #N.` There is no length limit, but explain rather than copy: the
+spec's own text stays in the spec, named on the Design line.
 
 Title: an imperative or a noun phrase naming the behavior, under 80 characters,
 prefixed with the requirement id or change row when it has one
