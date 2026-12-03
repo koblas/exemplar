@@ -1,6 +1,6 @@
 # Plans
 
-The map of Exemplar's plans: which document says what, how to read the references in code and commits, and where to find what is built and what is not. Status is not kept here: open work is in [GitHub Issues](https://github.com/koblas/exemplar/issues), each labelled with its phase, and on the shared [Idea to delivery](https://github.com/users/koblas/projects/2) project. A PRD requirement that is not built ends its id cell with `(not built: #N)`.
+The map of Exemplar's plans: which document says what, how to read the references in code and commits, and where to find what is built and what is not. Status is not kept here: open work is in [GitHub Issues](https://github.com/koblas/exemplar/issues), each labelled with its phase, and on the [exemplar](https://github.com/users/koblas/projects/2) project. A PRD requirement that is not built ends its id cell with `(not built: #N)`.
 
 ## Documents
 
